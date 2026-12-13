@@ -1,0 +1,11 @@
+n = ["Анна", "Борис", "Вера", "Глеб"]
+g = [5, 3, 4, 2]
+
+for i, (a, b) in enumerate(zip(n, g), start=1):
+    print(f"{i}. {a} — {b}")
+
+ok = [a for a, b in zip(n, g) if b >= 4]
+d = {a: b for a, b in zip(n, g)}
+
+print("Оценка не ниже 4:", ok)
+print("Словарь оценок:", d)

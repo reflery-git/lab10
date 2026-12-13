@@ -1,0 +1,6 @@
+n = ["Анна", "Иван", "Олег"]
+g = [5, 4, 3]
+r = []
+for a, b in zip(n, g):
+    r.append(f"{a}: {b}")
+print(r)

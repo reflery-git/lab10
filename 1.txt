@@ -1,0 +1,14 @@
+st = [
+    {"name": "Аня", "score": 75, "attempts": 2},
+    {"name": "Борис", "score": 55, "attempts": 1},
+    {"name": "Вера", "score": 90, "attempts": 3},
+    {"name": "Глеб", "score": 80, "attempts": 4},
+]
+r1 = []
+for p in st:
+    if p["score"] >= 60 and p["attempts"] <= 3:
+        r1.append(p["name"])
+print(r1)
+r2 = [p["name"] for p in st if p["score"] >= 60 and p["attempts"] <= 3]
+print(r1 == r2)
+print(r2)

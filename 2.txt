@@ -1,0 +1,23 @@
+import time
+sz = [10000, 100000, 1000000]
+for n in sz:
+    a = list(range(n))
+    t1 = []
+    t2 = []
+    for _ in range(7):
+        s = time.time()
+        r1 = []
+        for x in a:
+            if x % 2 == 0:
+                r1.append(x * x)
+        t1.append(time.time() - s)
+
+        s = time.time()
+        r2 = [x * x for x in a if x % 2 == 0]
+        t2.append(time.time() - s)
+
+    m1 = sum(t1) / len(t1)
+    m2 = sum(t2) / len(t2)
+    print(f"n={n}")
+    print("  loop:", [round(v, 6) for v in t1], "avg:", round(m1, 6))
+    print("  comp:", [round(v, 6) for v in t2], "avg:", round(m2, 6))
